@@ -1,0 +1,9 @@
+Relatorio_Projeto_RAG_Ecommerce.txt
+Aulas/
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
